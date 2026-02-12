@@ -1,0 +1,39 @@
+import java.util.Scanner;
+
+public class Switch_5B
+{
+    public static void main(String args[])
+    {
+        Scanner in = new Scanner(System.in);
+	int marks<=100;
+        System.out.print("Enter marks: ");
+        int marks = in.nextInt();
+
+        switch (marks >= 85 ? 4 :
+               (marks >= 60 ? 3 :
+               (marks >= 50 ? 2 :
+               (marks >= 35 ? 1 :
+	       (marks <= 35 ? 0 :-1)))))
+        {
+            case 4:
+                System.out.println("distinction");
+                break;
+
+            case 3:
+                System.out.println("1st class");
+                break;
+
+            case 2:
+                System.out.println("2nd class");
+                break;
+
+            case 1:
+                System.out.println("just pass");
+                break;
+
+            case 0:
+                System.out.println("Fail");
+                break;
+        }
+    }
+}
